@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ArtistRegistrationWindow</class>
+ <widget class="QMainWindow" name="ArtistRegistrationWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>880</width>
+    <height>580</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Artist Registration</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow {
+    background-color: #FFFFFF;
+}</string>
+  </property>
+
+  <widget class="QWidget" name="centralwidget">
+
+   <!-- Orange ARTIST tag -->
+   <widget class="QLabel" name="labelArtistHeader">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>25</y>
+      <width>140</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    background-color: #F07A2C;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    padding-left: 12px;
+}</string>
+    </property>
+    <property name="text">
+     <string>ARTIST</string>
+    </property>
+   </widget>
+
+   <!-- REGISTERATION title -->
+   <widget class="QLabel" name="labelTitle">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>85</y>
+      <width>400</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    font-size: 26px;
+    color: #000000;
+}</string>
+    </property>
+    <property name="text">
+     <string>REGISTERATION</string>
+    </property>
+   </widget>
+
+   <!-- FIRST NAME -->
+   <widget class="QLabel" name="labelFirstName">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>145</y>
+      <width>200</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    font-size: 11px;
+    color: #777777;
+}</string>
+    </property>
+    <property name="text">
+     <string>FIRST NAME</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEditFirstName">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>165</y>
+      <width>840</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {
+    border: none;
+    border-bottom: 1px solid #000000;
+    background: transparent;
+    font-size: 12px;
+}</string>
+    </property>
+   </widget>
+
+   <!-- LAST NAME -->
+   <widget class="QLabel" name="labelLastName">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>200</y>
+      <width>200</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    font-size: 11px;
+    color: #777777;
+}</string>
+    </property>
+    <property name="text">
+     <string>LAST NAME</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEditLastName">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>220</y>
+      <width>840</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {
+    border: none;
+    border-bottom: 1px solid #000000;
+    background: transparent;
+    font-size: 12px;
+}</string>
+    </property>
+   </widget>
+
+   <!-- CNIC NO. -->
+   <widget class="QLabel" name="labelCnic">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>255</y>
+      <width>200</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    font-size: 11px;
+    color: #777777;
+}</string>
+    </property>
+    <property name="text">
+     <string>CNIC NO.</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEditCnic">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>275</y>
+      <width>840</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {
+    border: none;
+    border-bottom: 1px solid #000000;
+    background: transparent;
+    font-size: 12px;
+}</string>
+    </property>
+   </widget>
+
+   <!-- PHONE NO. -->
+   <widget class="QLabel" name="labelPhone">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>310</y>
+      <width>200</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    font-size: 11px;
+    color: #777777;
+}</string>
+    </property>
+    <property name="text">
+     <string>PHONE NO.</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEditPhone">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>330</y>
+      <width>840</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {
+    border: none;
+    border-bottom: 1px solid #000000;
+    background: transparent;
+    font-size: 12px;
+}</string>
+    </property>
+   </widget>
+
+   <!-- EMAIL ID -->
+   <widget class="QLabel" name="labelEmail">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>365</y>
+      <width>200</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    font-size: 11px;
+    color: #777777;
+}</string>
+    </property>
+    <property name="text">
+     <string>EMAIL ID</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEditEmail">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>385</y>
+      <width>840</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {
+    border: none;
+    border-bottom: 1px solid #000000;
+    background: transparent;
+    font-size: 12px;
+}</string>
+    </property>
+   </widget>
+
+   <!-- PASSWORD -->
+   <widget class="QLabel" name="labelPassword">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>420</y>
+      <width>200</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    font-size: 11px;
+    color: #777777;
+}</string>
+    </property>
+    <property name="text">
+     <string>PASSWORD</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEditPassword">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>440</y>
+      <width>840</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="echoMode">
+     <enum>QLineEdit::Password</enum>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {
+    border: none;
+    border-bottom: 1px solid #000000;
+    background: transparent;
+    font-size: 12px;
+}</string>
+    </property>
+   </widget>
+
+   <!-- PORTFOLIO -->
+   <widget class="QLabel" name="labelPortfolio">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>475</y>
+      <width>200</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    font-size: 11px;
+    color: #777777;
+}</string>
+    </property>
+    <property name="text">
+     <string>PORTFOLIO</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEditPortfolio">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>495</y>
+      <width>840</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {
+    border: none;
+    border-bottom: 1px solid #000000;
+    background: transparent;
+    font-size: 12px;
+}</string>
+    </property>
+   </widget>
+
+   <!-- Buttons -->
+   <widget class="QPushButton" name="btnCancel">
+    <property name="geometry">
+     <rect>
+      <x>170</x>
+      <y>535</y>
+      <width>170</width>
+      <height>34</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #F07A2C;
+    color: white;
+    font-size: 14px;
+    border: none;
+}</string>
+    </property>
+    <property name="text">
+     <string>CANCEL</string>
+    </property>
+   </widget>
+
+   <widget class="QPushButton" name="btnRegister">
+    <property name="geometry">
+     <rect>
+      <x>520</x>
+      <y>535</y>
+      <width>170</width>
+      <height>34</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #F07A2C;
+    color: white;
+    font-size: 14px;
+    border: none;
+}</string>
+    </property>
+    <property name="text">
+     <string>REGISTER</string>
+    </property>
+   </widget>
+
+  </widget>
+
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>880</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

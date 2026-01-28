@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ArtistMenuWindow</class>
+ <widget class="QMainWindow" name="ArtistMenuWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>650</width>
+    <height>450</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Artist Menu</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow {
+    background-color: #E97332;   /* orange background */
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true">QWidget {
+    background-color: #F07A2C;
+}
+</string>
+   </property>
+   <widget class="QPushButton" name="btnUploadArtwork">
+    <property name="geometry">
+     <rect>
+      <x>75</x>
+      <y>60</y>
+      <width>500</width>
+      <height>70</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #FFFFFF;
+    color: #E97332;
+    border: none;
+    font-size: 24px;
+    font-weight: bold;
+}</string>
+    </property>
+    <property name="text">
+     <string>UPLOAD ARTWORK</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnViewYourArtwork">
+    <property name="geometry">
+     <rect>
+      <x>75</x>
+      <y>155</y>
+      <width>500</width>
+      <height>70</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #FFFFFF;
+    color: #E97332;
+    border: none;
+    font-size: 24px;
+    font-weight: bold;
+}</string>
+    </property>
+    <property name="text">
+     <string>VIEW YOUR ARTWORK</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnViewExhibition">
+    <property name="geometry">
+     <rect>
+      <x>75</x>
+      <y>250</y>
+      <width>500</width>
+      <height>70</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #FFFFFF;
+    color: #E97332;
+    border: none;
+    font-size: 24px;
+    font-weight: bold;
+}</string>
+    </property>
+    <property name="text">
+     <string>VIEW EXHIBITION</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>650</width>
+     <height>18</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
